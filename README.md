@@ -1,16 +1,14 @@
-## Hi there 👋
+# Reversable
 
-<!--
-**Reversable/Reversable** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineer. I build my own programs for the equipment I develop, and I make whatever I want.
 
-Here are some ideas to get you started:
+## What I make
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Programs for the equipment I develop, written for the job in front of me
+- Small tools I want for myself
+
+## A tool I use
+
+[Japanese lyrics board](https://jp-lyrics-km.ysggkm97.workers.dev)
+
+While a song plays on Spotify, this page shows the current line with a Korean reading and a Korean meaning. It does not play or skip the song. The source stays private.
